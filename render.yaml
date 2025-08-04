@@ -1,0 +1,7 @@
+services:
+  - type: cron
+    name: crypto-signal-bot
+    env: python
+    schedule: "*/15 * * * *"
+    buildCommand: ""
+    startCommand: "python sygnaly_ml.py"
